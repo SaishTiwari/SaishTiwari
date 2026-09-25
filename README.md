@@ -282,33 +282,7 @@ BSc Software Engineering
 
 </div>
 
-## Design Snapshot
 
-<table>
-<tr>
-<td align="center" width="33%">
-
-<img src="https://img.shields.io/badge/Look%20For-strong%20hierarchy-0F172A?style=for-the-badge" />
-
-Cards, spacing, and visual rhythm.
-
-</td>
-<td align="center" width="33%">
-
-<img src="https://img.shields.io/badge/Look%20For-dark%20contrast-1D4ED8?style=for-the-badge" />
-
-Clean gradients and sharp accent color.
-
-</td>
-<td align="center" width="33%">
-
-<img src="https://img.shields.io/badge/Look%20For-real%20signals-38BDF8?style=for-the-badge" />
-
-Stats, streaks, and meaningful project cards.
-
-</td>
-</tr>
-</table>
 
 ## Connect With Me
 
