@@ -1,111 +1,362 @@
-<div align="center">
+<sub>SOFTWARE ENGINEERING / UNITED STATES</sub>
 
-# Saish Tiwari
+# saish.
 
-**Software Engineer · Java · Cloud · Distributed Systems**
+### Software Engineer.
 
-*I build software that knows how to fail.*
+Java / Spring Boot / Distributed Systems / AWS
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/saishtiwari)
-[![Email](https://img.shields.io/badge/Email-181717?style=flat-square&logo=gmail&logoColor=white)](mailto:tiwarisaish381@gmail.com)
-![AWS Certified](https://img.shields.io/badge/AWS-Certified-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
-![Location](https://img.shields.io/badge/Maryland-USA-181717?style=flat-square)
+Building dependable backend systems, resilient applications,
+and infrastructure that makes engineering simpler.
 
-</div>
+[Portfolio ↗](https://saishtiwari.vercel.app/) &nbsp;·&nbsp;
+[LinkedIn ↗](https://linkedin.com/in/saishtiwari) &nbsp;·&nbsp;
+[Email ↗](mailto:tiwarisaish381@gmail.com)
+
+`Open to engineering opportunities across the United States`
 
 ---
 
-### `01` — About
+<table>
+<tr>
+<td width="15%" align="center">
 
-I'm a software engineer interested in what happens
-when software stops working.
+<img src="https://skillicons.dev/icons?i=aws" width="65" />
 
-I build backend services, automate infrastructure,
-and explore how distributed systems can become
-more resilient without becoming unnecessarily complex.
+</td>
+<td width="85%">
 
-- AWS Certified Solutions Architect – Associate
-- BSc (Hons) Software Engineering
-- Former President, Computer & Robotics Club
-- Open to engineering opportunities across the US
-- No employer visa sponsorship required
+<sub>PROFESSIONAL CERTIFICATION</sub>
 
-### `02` — Currently building
+### AWS Certified Solutions Architect – Associate
 
-## Phoenix
+Cloud Architecture · Security · Reliability
 
-**A Java framework for self-healing distributed applications.**
+![Certification](https://img.shields.io/badge/Certification-Active-17313B?style=flat-square)
 
-Instead of building another application, I decided
-to build something that helps other developers
-build more resilient applications.
+</td>
+</tr>
+</table>
+
+---
+
+<sub>01 / FLAGSHIP PROJECT</sub>
+
+## Software that heals itself.
+
+### Phoenix Framework
+
+[![Maven Central](https://img.shields.io/maven-central/v/io.github.saishtiwari/phoenix-core?style=flat-square&color=17313B)](https://central.sonatype.com/artifact/io.github.saishtiwari/phoenix-core)
+[![License](https://img.shields.io/badge/License-Apache_2.0-8A9A8B?style=flat-square)](https://github.com/SaishTiwari/phoenix-framework/blob/main/LICENSE)
+![Java](https://img.shields.io/badge/Java-21-A47B50?style=flat-square)
+[![CI](https://github.com/SaishTiwari/phoenix-framework/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/SaishTiwari/phoenix-framework/actions/workflows/ci.yml)
+
+**What if applications could recover from failures on their own?**
+
+Phoenix is an open-source, policy-driven Java framework
+for automated fault detection, classification, and recovery
+in distributed applications.
+
+<table>
+<tr>
+<td width="50%" align="center">
 
 ```text
-Service Failure
-      |
-      v
-  Detection
-      |
-      v
-Classification
-      |
-      v
-Recovery Strategy
-      |
-      v
-Healthy Service
+┌──────────────────────┐
+│   Service Registry   │
+└──────────┬───────────┘
+           │
+┌──────────▼───────────┐
+│  Monitoring Engine   │
+└──────────┬───────────┘
+           │
+┌──────────▼───────────┐
+│Failure Classification│
+└──────────┬───────────┘
+           │
+┌──────────▼───────────┐
+│   Recovery Engine    │
+└──────────────────────┘
 ```
 
-`Java` `Spring Boot` `Maven` `JUnit` `Docker`
+<sub>DETECT / CLASSIFY / RECOVER</sub>
 
-Heartbeat monitoring, service discovery, circuit
-breakers, exponential backoff, and automated recovery.
+</td>
+<td width="50%" valign="top">
 
-### `03` — Engineering impact
+**Built for resilience.**
 
-| Problem | Result |
-| :--- | ---: |
-| Slow staging deployments | 18 min → 7 min |
-| Test rollout downtime | 45 sec → <5 sec |
-| Manual AWS test provisioning | 45 min → 12 min |
-| Simulated failure detection | 10 min → 2 min |
-| Projected AWS compute costs | 30% reduction |
+- Heartbeat monitoring
+- Dynamic service discovery
+- Automated fault classification
+- Policy-driven recovery
+- Circuit breaker protection
+- Exponential-backoff retries
+- Controlled failure injection
 
-*Measured in development and testing environments
-during my professional experience.*
+Available as a reusable Java dependency
+through Maven Central.
 
-### `04` — Selected projects
+</td>
+</tr>
+</table>
 
-| Project | Description |
-| :--- | :--- |
-| **Phoenix** | Self-healing distributed application framework |
-| **Bojh** | Real-time logistics and vehicle booking platform |
-| **CloudDine** | Containerized Java microservices |
-| **Movie Ticketing API** | Concurrent seat booking and transactional APIs |
-| **Karya** | Native iOS productivity application |
+<table>
+<tr>
+<td align="center" width="33%">
+<h2>1,057</h2>
+<sub>AUTOMATED TESTS</sub>
+</td>
+<td align="center" width="33%">
+<h2>6/6</h2>
+<sub>RECOVERY SCENARIOS</sub>
+</td>
+<td align="center" width="33%">
+<h2>1.0.1</h2>
+<sub>PUBLISHED VERSION</sub>
+</td>
+</tr>
+</table>
 
-### `05` — Toolkit
+**Install Phoenix**
 
-<div align="center">
+```xml
+<dependency>
+    <groupId>io.github.saishtiwari</groupId>
+    <artifactId>phoenix-core</artifactId>
+    <version>1.0.1</version>
+</dependency>
+```
 
-<img src="https://skillicons.dev/icons?i=java,spring,python,aws,terraform,docker,kubernetes,githubactions,postgres,mongodb,git,swift&perline=6" />
+> [!NOTE]
+> **Let's build Phoenix together.**
+>
+> Interested in distributed systems, fault tolerance,
+> or open-source Java development?
+>
+> Architectural ideas, bug reports, documentation improvements,
+> research collaborations, and code contributions are welcome.
+> You don't need to be an expert to contribute.
 
-</div>
+[Explore Phoenix ↗](https://github.com/SaishTiwari/phoenix-framework)
+&nbsp;·&nbsp;
+[Contribute ↗](https://github.com/SaishTiwari/phoenix-framework/blob/main/CONTRIBUTING.md)
+&nbsp;·&nbsp;
+[Open an issue ↗](https://github.com/SaishTiwari/phoenix-framework/issues)
+&nbsp;·&nbsp;
+[Maven Central ↗](https://central.sonatype.com/artifact/io.github.saishtiwari/phoenix-core)
 
-### `06` — Currently exploring
-
-- GitOps with Argo CD and Flux
-- Distributed systems and fault tolerance
-- Infrastructure automation
-- Data structures and algorithms
+<sub>Currently intended for development, research, and experimentation.</sub>
 
 ---
 
-<div align="center">
+<sub>02 / SELECTED WORK</sub>
 
-**Less manual work. Fewer points of failure. Better software.**
+## Built to solve real problems.
 
-<sub>Built with curiosity, coffee, and occasionally
-questionable amounts of debugging.</sub>
+<table>
+<tr>
+<td width="32%" align="center">
 
-</div>
+```text
+API Gateway
+     │
+Domain Services
+     │
+ PostgreSQL
+```
+
+</td>
+<td width="68%">
+
+<sub>MICROSERVICES / BACKEND</sub>
+
+### CloudDine
+
+Containerized microservices for orders, menus,
+and users with centralized authentication
+and API Gateway communication.
+
+`Java` `Spring Boot` `Docker` `Kubernetes`
+
+</td>
+</tr>
+
+<tr>
+<td align="center">
+
+```text
+Booking Request
+      │
+Optimistic Lock
+      │
+  Reservation
+```
+
+</td>
+<td>
+
+<sub>BACKEND / CONCURRENCY</sub>
+
+### Movie Ticketing API
+
+Transactional booking workflows with optimistic
+locking to prevent conflicting seat reservations
+and maintain data integrity.
+
+`Java` `Spring Boot` `PostgreSQL`
+
+</td>
+</tr>
+
+<tr>
+<td align="center">
+
+```text
+  Customer
+      │
+  WebSocket
+      │
+    Driver
+```
+
+</td>
+<td>
+
+<sub>LOGISTICS / REAL-TIME SYSTEMS</sub>
+
+### Bojh
+
+A logistics and vehicle booking platform with
+real-time messaging, live location tracking,
+and authenticated booking workflows.
+
+`Node.js` `MongoDB` `Firebase` `WebSockets`
+
+</td>
+</tr>
+</table>
+
+[Explore all repositories ↗](https://github.com/SaishTiwari?tab=repositories)
+
+---
+
+<sub>03 / TECHNICAL TOOLKIT</sub>
+
+## Tools of the trade.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven" height="36" />
+
+**Backend engineering**
+
+Java, Spring Boot, REST APIs,
+Microservices, JPA/Hibernate
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://skillicons.dev/icons?i=aws,terraform,linux,bash" height="36" />
+
+**Cloud infrastructure**
+
+AWS, Terraform, IAM, VPC,
+CloudWatch, Infrastructure as Code
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,git" height="36" />
+
+**Delivery & automation**
+
+Docker, Kubernetes, CI/CD,
+GitHub Actions, Git
+
+</td>
+<td valign="top">
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,py" height="36" />
+
+**Data & reliability**
+
+PostgreSQL, MongoDB, MySQL,
+Python, JUnit, Fault Tolerance
+
+</td>
+</tr>
+</table>
+
+---
+
+<sub>04 / PROFESSIONAL EXPERIENCE</sub>
+
+## Hands-on, from API to infrastructure.
+
+<table>
+<tr>
+<td width="33%" align="center">
+<h2>61%</h2>
+<sub>FASTER STAGING DEPLOYMENTS</sub>
+<br/><br/>
+18 min → 7 min
+</td>
+<td width="33%" align="center">
+<h2>73%</h2>
+<sub>FASTER TEST PROVISIONING</sub>
+<br/><br/>
+45 min → 12 min
+</td>
+<td width="33%" align="center">
+<h2>30%</h2>
+<sub>PROJECTED COMPUTE SAVINGS</sub>
+<br/><br/>
+$40 → $28
+</td>
+</tr>
+</table>
+
+**Yaksha Soft** — Backend & DevOps Engineering
+
+**Adex International** — Cloud Engineering Apprenticeship
+
+<sub>Results from professional development and testing environments.</sub>
+
+---
+
+<sub>05 / CURRENTLY EXPLORING</sub>
+
+## Always a work in progress.
+
+`GitOps` `Argo CD` `Flux` `Distributed Systems`
+`Fault Tolerance` `Infrastructure Automation`
+
+---
+
+<table>
+<tr>
+<td width="60%">
+
+### saish.
+
+Building. Breaking. Learning. Rebuilding.
+
+<sub>United States · Open to engineering opportunities</sub>
+
+</td>
+<td width="40%" align="right">
+
+[Portfolio ↗](https://saishtiwari.vercel.app/)
+
+[LinkedIn ↗](https://linkedin.com/in/saishtiwari)
+
+[Get in touch ↗](mailto:tiwarisaish381@gmail.com)
+
+</td>
+</tr>
+</table>
